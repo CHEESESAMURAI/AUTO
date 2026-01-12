@@ -1,0 +1,80 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    line-height: 1;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Variants */
+.btn-primary {
+    background: var(--accent-gold);
+    color: #000;
+    /* subtle gradient feel */
+    background: linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-gold-hover) 100%);
+}
+
+.btn-primary:hover:not(:disabled) {
+    box-shadow: var(--shadow-gold);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--accent-gold);
+    color: var(--accent-gold);
+}
+
+.btn-outline:hover:not(:disabled) {
+    background: var(--accent-gold);
+    color: #000;
+}
+
+.btn-ghost {
+    background: transparent;
+    color: #fff;
+}
+
+.btn-ghost:hover:not(:disabled) {
+    color: var(--accent-gold);
+}
+
+.btn-white {
+    background: #fff;
+    color: #000;
+}
+
+.btn-white:hover:not(:disabled) {
+    background: #f0f0f0;
+}
+
+/* Sizes */
+.btn-sm {
+    font-size: 14px;
+    padding: 8px 16px;
+}
+
+.btn-md {
+    font-size: 16px;
+    padding: 12px 24px;
+}
+
+.btn-lg {
+    font-size: 18px;
+    padding: 16px 32px;
+}

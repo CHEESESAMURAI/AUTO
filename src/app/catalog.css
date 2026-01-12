@@ -1,0 +1,72 @@
+/* Catalog Page Layout */
+.catalog-container {
+    display: flex;
+    gap: 32px;
+    padding-top: 48px;
+    padding-bottom: 80px;
+}
+
+.catalog-sidebar {
+    width: 280px;
+    flex-shrink: 0;
+}
+
+.catalog-grid-section {
+    flex-grow: 1;
+}
+
+.catalog-header {
+    margin-bottom: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filter-group {
+    margin-bottom: 24px;
+}
+
+.filter-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #fff;
+}
+
+.filter-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filter-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.filter-checkbox:hover {
+    color: #fff;
+}
+
+.filter-range {
+    display: flex;
+    gap: 8px;
+}
+
+.filter-range input {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .catalog-container {
+        flex-direction: column;
+    }
+
+    .catalog-sidebar {
+        width: 100%;
+    }
+}
